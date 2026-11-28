@@ -5429,6 +5429,28 @@
       "enrich_last_attempt": "2026-10-25"
     }
   },
+  "ES0000012S48": {
+    "isincode": "ES0000012S48",
+    "description": "SPAGNA 30/07/2034 3,75%",
+    "redemptiondate": "30/07/2034",
+    "currencycode": "EUR",
+    "issuercode": "GOV_ES",
+    "issuerdescription": "Spagna",
+    "minimumlot": 1000,
+    "status": "Senior",
+    "couponperiodicity": 0.0,
+    "couponmonths": "7",
+    "ratingsp": "A+",
+    "ratingmoodys": "A3",
+    "ratingfitch": null,
+    "currentcouponrate": 0.0375,
+    "bondid": "1844307",
+    "_meta": {
+      "first_seen": "2026-11-28",
+      "to_review": true,
+      "enrich_last_attempt": "2026-11-28"
+    }
+  },
   "EU000A18YZ05": {
     "isincode": "EU000A18YZ05",
     "description": "EUROPEAN UNION 04/04/2036 1,125%",
