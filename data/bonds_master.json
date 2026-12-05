@@ -3263,7 +3263,8 @@
     "_meta": {
       "first_seen": null,
       "to_review": false,
-      "enrich_last_attempt": null
+      "enrich_last_attempt": null,
+      "missing_since": "2026-12-05"
     }
   },
   "DE000BU22080": {
@@ -18217,6 +18218,72 @@
       "first_seen": null,
       "to_review": false,
       "enrich_last_attempt": "2026-10-25"
+    }
+  },
+  "SK4000017166": {
+    "isincode": "SK4000017166",
+    "description": "SLOVACCHIA 14/05/2032 1%",
+    "redemptiondate": "14/05/2032",
+    "currencycode": "EUR",
+    "issuercode": "GOV_SK",
+    "issuerdescription": "Slovacchia",
+    "minimumlot": 1,
+    "status": "Senior",
+    "couponperiodicity": 1.0,
+    "couponmonths": "5",
+    "ratingsp": "A",
+    "ratingmoodys": "A3",
+    "ratingfitch": "A-",
+    "currentcouponrate": 0.01,
+    "bondid": "1844311",
+    "_meta": {
+      "first_seen": "2026-12-05",
+      "to_review": true,
+      "enrich_last_attempt": "2026-12-05"
+    }
+  },
+  "SK4000018958": {
+    "isincode": "SK4000018958",
+    "description": "SLOVACCHIA 21/04/2036 0,375%",
+    "redemptiondate": "21/04/2036",
+    "currencycode": "EUR",
+    "issuercode": "GOV_SK",
+    "issuerdescription": "Slovacchia",
+    "minimumlot": 1,
+    "status": "Senior",
+    "couponperiodicity": 1.0,
+    "couponmonths": "4",
+    "ratingsp": "A",
+    "ratingmoodys": "A3",
+    "ratingfitch": "A-",
+    "currentcouponrate": 0.00375,
+    "bondid": "1844309",
+    "_meta": {
+      "first_seen": "2026-12-05",
+      "to_review": true,
+      "enrich_last_attempt": "2026-12-05"
+    }
+  },
+  "SK4120014150": {
+    "isincode": "SK4120014150",
+    "description": "SLOVACCHIA 12/06/2028 1%",
+    "redemptiondate": "12/06/2028",
+    "currencycode": "EUR",
+    "issuercode": "GOV_SK",
+    "issuerdescription": "Slovacchia",
+    "minimumlot": 1,
+    "status": "Senior",
+    "couponperiodicity": 1.0,
+    "couponmonths": "6",
+    "ratingsp": "A",
+    "ratingmoodys": "A3",
+    "ratingfitch": "A-",
+    "currentcouponrate": 0.01,
+    "bondid": "1844310",
+    "_meta": {
+      "first_seen": "2026-12-05",
+      "to_review": true,
+      "enrich_last_attempt": "2026-12-05"
     }
   },
   "US037833BH21": {
