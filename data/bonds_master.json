@@ -16679,6 +16679,28 @@
       "enrich_last_attempt": "2026-12-01"
     }
   },
+  "IT0005793499": {
+    "isincode": "IT0005793499",
+    "description": "BOT 14/12/2027 ZC",
+    "redemptiondate": "14/12/2027",
+    "currencycode": "EUR",
+    "issuercode": "GOV_IT",
+    "issuerdescription": "Italia",
+    "minimumlot": 1000,
+    "status": "Senior",
+    "couponperiodicity": 0.0,
+    "couponmonths": null,
+    "ratingsp": "BBB+",
+    "ratingmoodys": "A (low)",
+    "ratingfitch": null,
+    "currentcouponrate": 0.0,
+    "bondid": "1844312",
+    "_meta": {
+      "first_seen": "2026-12-16",
+      "to_review": true,
+      "enrich_last_attempt": "2026-12-16"
+    }
+  },
   "IT0006526609": {
     "isincode": "IT0006526609",
     "description": "BEI 22/01/2029 ZC",
@@ -22127,7 +22149,8 @@
     "_meta": {
       "first_seen": null,
       "to_review": false,
-      "enrich_last_attempt": null
+      "enrich_last_attempt": null,
+      "missing_since": "2026-12-16"
     }
   },
   "XS1167667283": {
@@ -22841,7 +22864,8 @@
     "_meta": {
       "first_seen": null,
       "to_review": false,
-      "enrich_last_attempt": null
+      "enrich_last_attempt": null,
+      "missing_since": "2026-12-16"
     }
   },
   "XS1547492410": {
