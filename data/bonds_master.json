@@ -14007,7 +14007,8 @@
     "_meta": {
       "first_seen": null,
       "to_review": false,
-      "enrich_last_attempt": null
+      "enrich_last_attempt": null,
+      "missing_since": "2026-12-17"
     }
   },
   "IT0005519787": {
@@ -26133,7 +26134,8 @@
     "_meta": {
       "first_seen": null,
       "to_review": false,
-      "enrich_last_attempt": null
+      "enrich_last_attempt": null,
+      "missing_since": "2026-12-17"
     }
   },
   "XS2395954998": {
@@ -27238,7 +27240,8 @@
     "_meta": {
       "first_seen": null,
       "to_review": false,
-      "enrich_last_attempt": null
+      "enrich_last_attempt": null,
+      "missing_since": "2026-12-17"
     }
   },
   "XS2571922884": {
